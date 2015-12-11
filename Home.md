@@ -15,5 +15,3 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Bayesian Program Learning](http://www.sciencemag.org/content/350/6266/1332.full.pdf)
 
 [A Kaggle Winner story](http://blog.kaggle.com/2015/12/03/dato-winners-interview-1st-place-mad-professors/)
-
-hello
