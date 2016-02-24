@@ -8,6 +8,9 @@ Welcome to the ReadingGroup wiki! You can edit it.
 [Deep Compression](http://arxiv.org/pdf/1512.03385v1.pdf)
 
 [Distributed Training with SSP by Xing's group](http://arxiv.org/pdf/1512.02728v1.pdf)
+
+[BinaryNet: Training Deep Neural Networks with Weights and Activations Constrained to +1 or -1](http://arxiv.org/pdf/1602.02830v1.pdf)
+
 ##* Linear Model
 
 
